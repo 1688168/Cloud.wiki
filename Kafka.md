@@ -13,3 +13,7 @@
 
 * Describe a topic  
   kafka-topics.sh --bootstrap-server localhost:9092 --topic first_topic --describe
+
+* Delete a Topic  
+  kafka-topics.sh --bootstrap-server localhost:9092 --topic first_topic --delete
+  (only works if delete.topic.enable=true)
