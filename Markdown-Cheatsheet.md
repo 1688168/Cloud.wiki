@@ -16,7 +16,6 @@ vector<int> my_vec;
 - [ ] b) another checkbox
 
 
-### some color
-
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+### some color:  
+Do you see ${\color{red}Welcome \space\color{lightblue}To \space\color{orange}Stackoverflow}$ some inline colors?
 
